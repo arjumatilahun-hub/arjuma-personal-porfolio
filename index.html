@@ -13,7 +13,9 @@
     <meta name="author" content="Arjuma Tilahun Jalata">
 
     <title>Arjuma Tilahun Jalata | Portfolio</title>
-
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
     <link rel="icon" href="images/favicon.png">
 </head>
 
@@ -29,9 +31,9 @@
          width="200"
          height="200">
 
-    <p>Third-year Software Engineering student and aspiring web developer.</p>
+    <p class="tagline">Third-year Software Engineering student and aspiring web developer.</p>
  <button type="button"
-    onclick="document.getElementById('hireDialog').showModal()">
+    onclick="document.getElementById('hireDialog').showModal()" class="btn">
     Hire me
 </button>
 <dialog id="hireDialog">
@@ -54,10 +56,10 @@
 
 </dialog>
     <nav>
-        <a href="#about">About</a> |
-        <a href="#skills">Skills</a> |
-        <a href="#projects">Projects</a> |
-        <a href="#contact">Contact</a> |
+        <a href="#about">About</a> 
+        <a href="#skills">Skills</a> 
+        <a href="#projects">Projects</a> 
+        <a href="#contact">Contact</a> 
         <a href="projects.html">All Projects</a>
     </nav>
     </header>
@@ -124,14 +126,14 @@
 
    <ul>
     <li>Programming Languages
-        <ul type="square">
+        <ul>
             <li>C++</li>
             <li>Java</li>
             <li>JavaScript</li>
         </ul>
     </li>
     <li>Web Development
-        <ul type="circle">
+        <ul>
             <li>Html</li>
             <li>CSS</li>
             <li>JavaScript</li>
@@ -198,7 +200,7 @@
 
     <h2>Projects</h2>
 
-    <article>
+    <article class="card">
     <h3>Simple Calculator</h3>
     <img src="images/project-calculator.png"
          alt="Screenshot of my simple calculator project"
@@ -210,7 +212,7 @@
 
     </article>
 
-    <article>
+    <article class="card">
 
     <h3>Library Management System</h3>
     <img
@@ -225,7 +227,7 @@
     
     </article>
 
-    <article>
+   <article class="card">
 
     
     <h3>Smart Parking Management System</h3>
@@ -282,7 +284,7 @@ int main() {
     Addis Ababa Science and Technology University,
     <time datetime="2023-09">September 2023</time> – present
 </p>
-   <table border="1" cellpadding="8" cellspacing="0">
+   <table>
 
     <caption>Academic Record — BSc in Software Engineering</caption>
 
@@ -438,7 +440,7 @@ int main() {
 
 <h3>Send me a message</h3>
 
-<form action="thank-you.html" method="post" enctype="multipart/form-data>
+<form action="thank-you.html" method="post" enctype="multipart/form-data">
 
 <fieldset>
     <legend>Your Details</legend>
@@ -550,7 +552,7 @@ int main() {
 <input type="checkbox" id="copy" name="copy" value="yes">
 <label for="copy">Send me a copy of this message</label>
 
-<button type="submit">Send Message</button>
+<button type="submit" class="btn">Send Message</button>
 
 <button type="reset">Clear</button>
 
